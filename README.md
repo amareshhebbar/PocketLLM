@@ -118,7 +118,55 @@ Want to test a different model? Just hit the back button, download a new one fro
 
 
 ---
+<details>
+<summary><b> How to run on your phone</b> </summary>
+<br>
 
+Here is the step-by-step guide to get this native C++ app running on your actual device
+
+**1. Install Dependencies**
+```bash
+npm i
+````
+
+**2. The Dev Server (Skip this)**
+
+```bash
+npx expo start
+```
+
+*(Note: This starts the standard Expo server, but **do not use this here**. The offline AI uses a native C++ engine, which means it will NOT work on the Web or inside the standard Expo Go app.)*
+
+**3. Run Directly on Your Phone (Recommended)**
+To run the true native build on your physical device:
+
+1.  Enable **Developer Options** and **USB Debugging** on your Android phone.
+2.  Connect your phone to your computer via USB.
+3.  Run this command:
+
+
+```bash
+npx expo run:android
+```
+
+4.  Allow the installation permissions on your phone screen, and watch the magic happen.
+
+**4. Build a Standalone APK**
+If you want to generate an `.apk` file to install permanently or share with others:
+
+```bash
+npx expo prebuild
+
+eas build -p android --profile preview
+```
+
+*(Note: You will need to have the EAS CLI installed (`npm install -g eas-cli`) and be logged in to an Expo account to run the build command).*
+
+</details>
+
+```
+```
+---
 <details>
 <summary><b>>>> Security</b> </summary>
 
