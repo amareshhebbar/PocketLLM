@@ -82,8 +82,8 @@ export const AVAILABLE_MODELS: AIModel[] = [
 ---
 
 <details>
-<summary><b>How's it Working</b> </summary>
-
+<summary><b>>>>> How's it Working</b></summary>
+<br>
 
 PocketLLM wraps a highly complex C++ engine into a simple, two-screen experience:
 
@@ -101,21 +101,25 @@ Want to test a different model? Just hit the back button, download a new one fro
 
 ---
 
-###  See it in Action
+### See it in Action
 
 **Complete Walkthrough**
-<video src="working/complete_working.mp4" autoplay loop muted playsinline width="100%"></video>
+<br>
+[Youtube Video Link](https://www.youtube.com/watch?v=9plVD28HQ84)
 
 <br>
 
 **Live Chat Demo**
-<video src="working/chat_working.mp4" autoplay loop muted playsinline width="100%"></video>
+<br>
+[YOutube Shorts Link](https://youtube.com/shorts/eNNV-Mw9K08)
 
+<br>
 
-![Other Models List](working/modes_list.jpeg)
+**Model Listing**
+
+[ScreenShort of the models list](working/modes_list.jpeg)
 
 </details>
-
 
 ---
 <details>
